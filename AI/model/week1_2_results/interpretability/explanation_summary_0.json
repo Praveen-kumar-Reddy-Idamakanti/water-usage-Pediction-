@@ -1,0 +1,255 @@
+{
+  "instance_idx": 0,
+  "base_value": 0.024044116587500844,
+  "prediction": -5.174596168222578e-11,
+  "top_positive_contributors": [
+    {
+      "feature": "anomaly_label",
+      "contribution": 4.628992153913075e-06
+    },
+    {
+      "feature": "is_anomaly",
+      "contribution": 1.1572480522028025e-06
+    },
+    {
+      "feature": "usage_std_scaled",
+      "contribution": 1.123216320811431e-06
+    },
+    {
+      "feature": "max_appliance_usage_scaled",
+      "contribution": 1.1232163207667923e-06
+    },
+    {
+      "feature": "Class_StFaucet_scaled",
+      "contribution": 1.1232162615868866e-06
+    }
+  ],
+  "top_negative_contributors": [
+    {
+      "feature": "TOTAL_scaled",
+      "contribution": -0.024014899640468067
+    },
+    {
+      "feature": "TOTAL_log_scaled",
+      "contribution": -3.3965615952192664e-05
+    },
+    {
+      "feature": "Class_StFaucet_ratio_scaled",
+      "contribution": -3.5805997364699148e-06
+    },
+    {
+      "feature": "Class_StFaucet_log_scaled",
+      "contribution": -9.011565163252382e-07
+    },
+    {
+      "feature": "usage_intensity_scaled",
+      "contribution": -7.842197473398976e-07
+    }
+  ],
+  "feature_contributions": [
+    [
+      "TOTAL_scaled",
+      -0.024014899640468067
+    ],
+    [
+      "TOTAL_log_scaled",
+      -3.3965615952192664e-05
+    ],
+    [
+      "anomaly_label",
+      4.628992153913075e-06
+    ],
+    [
+      "Class_StFaucet_ratio_scaled",
+      -3.5805997364699148e-06
+    ],
+    [
+      "is_anomaly",
+      1.1572480522028025e-06
+    ],
+    [
+      "usage_std_scaled",
+      1.123216320811431e-06
+    ],
+    [
+      "max_appliance_usage_scaled",
+      1.1232163207667923e-06
+    ],
+    [
+      "Class_StFaucet_scaled",
+      1.1232162615868866e-06
+    ],
+    [
+      "Class_StFaucet_log_scaled",
+      -9.011565163252382e-07
+    ],
+    [
+      "usage_intensity_scaled",
+      -7.842197473398976e-07
+    ],
+    [
+      "Class_StFaucet_active_scaled",
+      5.831737008342052e-07
+    ],
+    [
+      "active_appliances_scaled",
+      5.831737008325938e-07
+    ],
+    [
+      "usage_concentration_scaled",
+      5.831737008312854e-07
+    ],
+    [
+      "TOTAL_log",
+      -5.327433037925769e-07
+    ],
+    [
+      "usage_variance_scaled",
+      -3.5226808453940763e-07
+    ],
+    [
+      "Class_StFaucet_ratio",
+      -4.542342855757031e-08
+    ],
+    [
+      "Class_StFaucet_active",
+      1.0659015259587922e-08
+    ],
+    [
+      "usage_concentration",
+      1.0659015259565242e-08
+    ],
+    [
+      "active_appliances",
+      1.065901525956385e-08
+    ],
+    [
+      "usage_intensity",
+      -8.631626323295222e-09
+    ],
+    [
+      "usage_cluster",
+      7.083294127329801e-09
+    ],
+    [
+      "Class_StFaucet",
+      5.456256789744625e-09
+    ],
+    [
+      "max_appliance_usage",
+      5.45625678974417e-09
+    ],
+    [
+      "Class_StFaucet_log",
+      -2.793877354743758e-09
+    ],
+    [
+      "usage_std",
+      1.0912087453306068e-09
+    ],
+    [
+      "usage_variance",
+      -2.077985667570924e-11
+    ],
+    [
+      "Class_StDishWasher_ratio",
+      0.0
+    ],
+    [
+      "bathroom_interaction",
+      0.0
+    ],
+    [
+      "kitchen_interaction",
+      0.0
+    ],
+    [
+      "Class_StToilet_log",
+      0.0
+    ],
+    [
+      "Class_StShower_log",
+      0.0
+    ],
+    [
+      "Class_HEClothesWasher_log",
+      0.0
+    ],
+    [
+      "Class_StDishWasher_log",
+      0.0
+    ],
+    [
+      "Class_StToilet_scaled",
+      0.0
+    ],
+    [
+      "Class_StShower_scaled",
+      0.0
+    ],
+    [
+      "Class_HEClothesWasher_scaled",
+      0.0
+    ],
+    [
+      "Class_StDishWasher_scaled",
+      0.0
+    ],
+    [
+      "Class_StToilet_active_scaled",
+      0.0
+    ],
+    [
+      "Class_StShower_active_scaled",
+      0.0
+    ],
+    [
+      "kitchen_interaction_scaled",
+      0.0
+    ],
+    [
+      "Class_StToilet_log_scaled",
+      0.0
+    ],
+    [
+      "Class_StShower_log_scaled",
+      0.0
+    ],
+    [
+      "Class_HEClothesWasher_log_scaled",
+      0.0
+    ],
+    [
+      "Class_StDishWasher_log_scaled",
+      0.0
+    ],
+    [
+      "Class_HEClothesWasher_active_scaled",
+      0.0
+    ],
+    [
+      "Class_StDishWasher_active_scaled",
+      0.0
+    ],
+    [
+      "Class_StToilet_ratio_scaled",
+      0.0
+    ],
+    [
+      "Class_StShower_ratio_scaled",
+      0.0
+    ],
+    [
+      "Class_HEClothesWasher_ratio_scaled",
+      0.0
+    ],
+    [
+      "Class_StDishWasher_ratio_scaled",
+      0.0
+    ],
+    [
+      "bathroom_interaction_scaled",
+      0.0
+    ]
+  ]
+}

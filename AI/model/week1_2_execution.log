@@ -1,0 +1,389 @@
+2026-02-04 15:47:52,220 - INFO - Initialized 9 models for comparison
+2026-02-04 15:47:52,221 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:47:52,245 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:47:52,245 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:47:52,246 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:47:52,246 - ERROR - Error in data validation: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:47:52,247 - INFO - Step 2: Model Comparison
+2026-02-04 15:47:52,247 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:47:52,247 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:47:52,247 - ERROR - Error in model comparison: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:47:52,247 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:49:59,218 - INFO - Initialized 9 models for comparison
+2026-02-04 15:49:59,219 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:49:59,219 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:49:59,219 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:49:59,219 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:49:59,219 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:49:59,220 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:49:59,220 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:49:59,221 - INFO - Step 2: Model Comparison
+2026-02-04 15:49:59,221 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:49:59,221 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:49:59,221 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:49:59,221 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:49:59,222 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:50:38,337 - INFO - Initialized 9 models for comparison
+2026-02-04 15:50:38,338 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:50:38,338 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:50:38,338 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:50:38,338 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:50:38,338 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:50:38,339 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:50:38,339 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:50:38,339 - INFO - Step 2: Model Comparison
+2026-02-04 15:50:38,339 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:50:38,339 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:50:38,340 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:50:38,340 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:50:38,340 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:51:19,114 - INFO - Initialized 9 models for comparison
+2026-02-04 15:51:19,114 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:51:19,115 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:51:19,115 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:51:19,115 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:19,115 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:19,116 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:19,116 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:19,116 - INFO - Step 2: Model Comparison
+2026-02-04 15:51:19,116 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:19,116 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:19,117 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:19,117 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:19,117 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:51:44,833 - INFO - Initialized 9 models for comparison
+2026-02-04 15:51:44,834 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:51:44,834 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:51:44,834 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:51:44,834 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:44,834 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:44,835 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:44,835 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:44,836 - INFO - Step 2: Model Comparison
+2026-02-04 15:51:44,836 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:44,836 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:44,836 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:44,836 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:44,837 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:51:56,978 - INFO - Initialized 9 models for comparison
+2026-02-04 15:51:56,978 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:51:56,979 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:51:56,979 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:51:56,979 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:56,979 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:56,980 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:56,980 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:56,980 - INFO - Step 2: Model Comparison
+2026-02-04 15:51:56,981 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:51:56,981 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:51:56,981 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:56,981 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:51:56,982 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:52:31,622 - INFO - Initialized 9 models for comparison
+2026-02-04 15:52:31,622 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:52:31,622 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:52:31,622 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:52:31,623 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:52:31,623 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:52:31,624 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:52:31,624 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:52:31,624 - INFO - Step 2: Model Comparison
+2026-02-04 15:52:31,624 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:52:31,624 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:52:31,624 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:52:31,625 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:52:31,625 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:54:09,186 - INFO - Initialized 9 models for comparison
+2026-02-04 15:54:09,187 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:54:09,187 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:54:09,187 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:54:09,187 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:54:09,188 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:54:09,189 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:54:09,189 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:54:09,189 - INFO - Step 2: Model Comparison
+2026-02-04 15:54:09,189 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:54:09,189 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:54:09,190 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:54:09,190 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:54:09,190 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:55:09,751 - INFO - Initialized 9 models for comparison
+2026-02-04 15:55:09,751 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:55:09,751 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:55:09,751 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:55:09,751 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:55:09,752 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:55:09,752 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:55:09,752 - ERROR - Error in data validation: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:55:09,753 - INFO - Step 2: Model Comparison
+2026-02-04 15:55:09,753 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:55:09,753 - INFO - Loading data from: C:\Users\prave\Desktop\Research Paper\sasank\Water-Usage-Dataset\processed\datasets
+2026-02-04 15:55:09,753 - ERROR - Error loading datasets: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:55:09,753 - ERROR - Error in model comparison: [Errno 2] No such file or directory: 'C:\\Users\\prave\\Desktop\\Research Paper\\sasank\\Water-Usage-Dataset\\processed\\datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:55:09,754 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:58:38,052 - INFO - Initialized 9 models for comparison
+2026-02-04 15:58:38,059 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:58:38,059 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:58:38,059 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:58:38,059 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:58:38,059 - INFO - Loading data from: ../../Water-Usage-Dataset/processed/datasets
+2026-02-04 15:58:38,065 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:58:38,066 - ERROR - Error in data validation: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:58:38,066 - INFO - Step 2: Model Comparison
+2026-02-04 15:58:38,066 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:58:38,066 - INFO - Loading data from: ../../Water-Usage-Dataset/processed/datasets
+2026-02-04 15:58:38,066 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:58:38,067 - ERROR - Error in model comparison: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:58:38,067 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 15:59:45,849 - INFO - Initialized 9 models for comparison
+2026-02-04 15:59:45,849 - INFO - Week 1-2 Sprint initialized
+2026-02-04 15:59:45,850 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 15:59:45,850 - INFO - Step 1: Data Quality Validation
+2026-02-04 15:59:45,850 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:59:45,850 - INFO - Loading data from: ../../Water-Usage-Dataset/processed/datasets
+2026-02-04 15:59:45,852 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:59:45,852 - ERROR - Error in data validation: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:59:45,852 - INFO - Step 2: Model Comparison
+2026-02-04 15:59:45,852 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 15:59:45,853 - INFO - Loading data from: ../../Water-Usage-Dataset/processed/datasets
+2026-02-04 15:59:45,853 - ERROR - Error loading datasets: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:59:45,853 - ERROR - Error in model comparison: [Errno 2] No such file or directory: '../../Water-Usage-Dataset/processed/datasets\\Trainset_phase2_simple.csv'
+2026-02-04 15:59:45,853 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 16:02:14,760 - INFO - Initialized 9 models for comparison
+2026-02-04 16:02:14,761 - INFO - Week 1-2 Sprint initialized
+2026-02-04 16:02:14,761 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 16:02:14,761 - INFO - Step 1: Data Quality Validation
+2026-02-04 16:02:14,762 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:02:14,762 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:02:21,002 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:02:21,003 - INFO - Validating data quality for Training...
+2026-02-04 16:02:22,134 - INFO - Data quality validation completed for Training
+2026-02-04 16:02:22,135 - INFO - Validating data quality for Validation...
+2026-02-04 16:02:22,679 - INFO - Data quality validation completed for Validation
+2026-02-04 16:02:22,680 - INFO - Validating data quality for Test...
+2026-02-04 16:02:23,225 - INFO - Data quality validation completed for Test
+2026-02-04 16:02:23,226 - INFO - Data quality validation completed
+2026-02-04 16:02:23,310 - INFO - Step 2: Model Comparison
+2026-02-04 16:02:23,311 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:02:23,311 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:02:29,722 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:02:29,722 - INFO - Loading production features...
+2026-02-04 16:02:29,722 - INFO - Loaded 51 selected features
+2026-02-04 16:02:29,722 - INFO - Preparing data for model training...
+2026-02-04 16:02:30,053 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:02:30,053 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:02:30,053 - INFO - Starting complete model comparison pipeline...
+2026-02-04 16:02:30,054 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:02:30,054 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:02:36,216 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:02:36,217 - INFO - Loading production features...
+2026-02-04 16:02:36,217 - INFO - Loaded 51 selected features
+2026-02-04 16:02:36,218 - INFO - Preparing data for model training...
+2026-02-04 16:02:36,572 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:02:36,572 - INFO - Data loaded - Features: 51, Train samples: 777600
+2026-02-04 16:02:36,572 - INFO - Starting model training and evaluation...
+2026-02-04 16:02:36,573 - INFO - Training random_forest...
+2026-02-04 16:02:59,431 - INFO - random_forest completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:02:59,434 - INFO - Training xgboost...
+2026-02-04 16:03:04,147 - INFO - xgboost completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:03:04,147 - INFO - Training lightgbm...
+2026-02-04 16:03:07,324 - INFO - lightgbm completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:03:07,324 - INFO - Training gradient_boosting...
+2026-02-04 16:04:49,584 - INFO - gradient_boosting completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:04:49,585 - INFO - Training ridge...
+2026-02-04 16:04:50,234 - INFO - ridge completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:04:50,234 - INFO - Training lasso...
+2026-02-04 16:04:50,827 - INFO - lasso completed - Val R²: 0.7041, Test R²: 0.7041
+2026-02-04 16:04:50,828 - INFO - Training elastic_net...
+2026-02-04 16:04:51,650 - INFO - elastic_net completed - Val R²: 0.9135, Test R²: 0.9124
+2026-02-04 16:04:51,650 - INFO - Training mlp...
+2026-02-04 16:07:42,914 - INFO - mlp completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:07:42,914 - INFO - Training svr...
+2026-02-04 16:07:52,684 - INFO - svr completed - Val R²: 0.7205, Test R²: 0.6932
+2026-02-04 16:07:52,684 - INFO - Model training completed. Results for 9 models.
+2026-02-04 16:07:52,685 - INFO - Creating ensemble models...
+2026-02-04 16:07:52,688 - INFO - Training voting_ensemble...
+2026-02-04 16:07:52,688 - ERROR - Error creating ensemble models: name 'X_train' is not defined
+2026-02-04 16:07:52,688 - INFO - Generating comparison report...
+2026-02-04 16:07:52,735 - INFO - Comparison report saved to ./week1_2_results\model_comparison\model_comparison_report.csv
+2026-02-04 16:07:52,735 - INFO - Creating model comparison plots...
+2026-02-04 16:07:54,186 - INFO - Multi-metric comparison plot saved to ./week1_2_results\model_comparison\multi_metric_comparison.png
+2026-02-04 16:08:06,522 - INFO - Generating comparison report...
+2026-02-04 16:08:06,524 - INFO - Saving top 3 models...
+2026-02-04 16:08:06,528 - INFO - Saved ridge to ./week1_2_results\model_comparison\best_models\ridge_best_model.joblib
+2026-02-04 16:08:06,533 - INFO - Saved mlp to ./week1_2_results\model_comparison\best_models\mlp_best_model.joblib
+2026-02-04 16:08:06,583 - INFO - Saved random_forest to ./week1_2_results\model_comparison\best_models\random_forest_best_model.joblib
+2026-02-04 16:08:06,585 - ERROR - Error in complete comparison: 'r2'
+2026-02-04 16:08:06,586 - ERROR - Error in model comparison: 'r2'
+2026-02-04 16:08:06,773 - ERROR - Model comparison failed. Stopping sprint.
+2026-02-04 16:09:08,815 - INFO - Initialized 9 models for comparison
+2026-02-04 16:09:08,815 - INFO - Week 1-2 Sprint initialized
+2026-02-04 16:09:08,815 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 16:09:08,815 - INFO - Step 1: Data Quality Validation
+2026-02-04 16:09:08,816 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:09:08,816 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:09:14,437 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:09:14,437 - INFO - Validating data quality for Training...
+2026-02-04 16:09:15,526 - INFO - Data quality validation completed for Training
+2026-02-04 16:09:15,527 - INFO - Validating data quality for Validation...
+2026-02-04 16:09:16,066 - INFO - Data quality validation completed for Validation
+2026-02-04 16:09:16,066 - INFO - Validating data quality for Test...
+2026-02-04 16:09:16,603 - INFO - Data quality validation completed for Test
+2026-02-04 16:09:16,604 - INFO - Data quality validation completed
+2026-02-04 16:09:16,633 - INFO - Step 2: Model Comparison
+2026-02-04 16:09:16,633 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:09:16,633 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:09:22,130 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:09:22,130 - INFO - Loading production features...
+2026-02-04 16:09:22,133 - INFO - Loaded 51 selected features
+2026-02-04 16:09:22,133 - INFO - Preparing data for model training...
+2026-02-04 16:09:22,422 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:09:22,422 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:09:22,422 - INFO - Starting complete model comparison pipeline...
+2026-02-04 16:09:22,423 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:09:22,423 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:09:28,029 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:09:28,029 - INFO - Loading production features...
+2026-02-04 16:09:28,030 - INFO - Loaded 51 selected features
+2026-02-04 16:09:28,030 - INFO - Preparing data for model training...
+2026-02-04 16:09:28,381 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:09:28,381 - INFO - Data loaded - Features: 51, Train samples: 777600
+2026-02-04 16:09:28,382 - INFO - Starting model training and evaluation...
+2026-02-04 16:09:28,382 - INFO - Training random_forest...
+2026-02-04 16:09:51,228 - INFO - random_forest completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:09:51,228 - INFO - Training xgboost...
+2026-02-04 16:09:56,205 - INFO - xgboost completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:09:56,205 - INFO - Training lightgbm...
+2026-02-04 16:09:59,306 - INFO - lightgbm completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:09:59,306 - INFO - Training gradient_boosting...
+2026-02-04 16:11:35,140 - INFO - gradient_boosting completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:11:35,140 - INFO - Training ridge...
+2026-02-04 16:11:35,813 - INFO - ridge completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:11:35,813 - INFO - Training lasso...
+2026-02-04 16:11:36,446 - INFO - lasso completed - Val R²: 0.7041, Test R²: 0.7041
+2026-02-04 16:11:36,446 - INFO - Training elastic_net...
+2026-02-04 16:11:37,328 - INFO - elastic_net completed - Val R²: 0.9135, Test R²: 0.9124
+2026-02-04 16:11:37,328 - INFO - Training mlp...
+2026-02-04 16:13:39,443 - INFO - mlp completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:13:39,443 - INFO - Training svr...
+2026-02-04 16:13:49,177 - INFO - svr completed - Val R²: 0.7205, Test R²: 0.6932
+2026-02-04 16:13:49,177 - INFO - Model training completed. Results for 9 models.
+2026-02-04 16:13:49,178 - INFO - Creating ensemble models...
+2026-02-04 16:13:49,178 - INFO - Training voting_ensemble...
+2026-02-04 16:16:49,440 - INFO - voting_ensemble - Val R²: 1.0000, Test R²: 0.9999
+2026-02-04 16:16:49,440 - INFO - Training stacking_ensemble...
+2026-02-04 16:27:25,943 - INFO - Initialized 9 models for comparison
+2026-02-04 16:27:25,944 - INFO - Week 1-2 Sprint initialized
+2026-02-04 16:27:25,944 - INFO - Starting Week 1-2 Model Development Sprint
+2026-02-04 16:27:25,944 - INFO - Step 1: Data Quality Validation
+2026-02-04 16:27:25,944 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:27:25,945 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:27:32,230 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:27:32,231 - INFO - Validating data quality for Training...
+2026-02-04 16:27:33,442 - INFO - Data quality validation completed for Training
+2026-02-04 16:27:33,443 - INFO - Validating data quality for Validation...
+2026-02-04 16:27:34,054 - INFO - Data quality validation completed for Validation
+2026-02-04 16:27:34,055 - INFO - Validating data quality for Test...
+2026-02-04 16:27:34,607 - INFO - Data quality validation completed for Test
+2026-02-04 16:27:34,608 - INFO - Data quality validation completed
+2026-02-04 16:27:34,645 - INFO - Step 2: Model Comparison
+2026-02-04 16:27:34,645 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:27:34,645 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:27:40,083 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:27:40,084 - INFO - Loading production features...
+2026-02-04 16:27:40,089 - INFO - Loaded 51 selected features
+2026-02-04 16:27:40,089 - INFO - Preparing data for model training...
+2026-02-04 16:27:40,410 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:27:40,410 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:27:40,411 - INFO - Starting complete model comparison pipeline...
+2026-02-04 16:27:40,411 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:27:40,412 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:27:46,291 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:27:46,291 - INFO - Loading production features...
+2026-02-04 16:27:46,292 - INFO - Loaded 51 selected features
+2026-02-04 16:27:46,292 - INFO - Preparing data for model training...
+2026-02-04 16:27:46,631 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:27:46,631 - INFO - Data loaded - Features: 51, Train samples: 777600
+2026-02-04 16:27:46,631 - INFO - Starting model training and evaluation...
+2026-02-04 16:27:46,632 - INFO - Training random_forest...
+2026-02-04 16:28:08,378 - INFO - random_forest completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:28:08,379 - INFO - Training xgboost...
+2026-02-04 16:28:13,449 - INFO - xgboost completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:28:13,450 - INFO - Training lightgbm...
+2026-02-04 16:28:16,997 - INFO - lightgbm completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:28:16,998 - INFO - Training gradient_boosting...
+2026-02-04 16:29:48,527 - INFO - gradient_boosting completed - Val R²: 0.9997, Test R²: 0.9994
+2026-02-04 16:29:48,528 - INFO - Training ridge...
+2026-02-04 16:29:49,187 - INFO - ridge completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:29:49,187 - INFO - Training lasso...
+2026-02-04 16:29:49,794 - INFO - lasso completed - Val R²: 0.7041, Test R²: 0.7041
+2026-02-04 16:29:49,795 - INFO - Training elastic_net...
+2026-02-04 16:29:50,676 - INFO - elastic_net completed - Val R²: 0.9135, Test R²: 0.9124
+2026-02-04 16:29:50,677 - INFO - Training mlp...
+2026-02-04 16:31:51,696 - INFO - mlp completed - Val R²: 1.0000, Test R²: 1.0000
+2026-02-04 16:31:51,696 - INFO - Training svr...
+2026-02-04 16:32:11,613 - INFO - svr completed - Val R²: 0.7205, Test R²: 0.6932
+2026-02-04 16:32:11,613 - INFO - Model training completed. Results for 9 models.
+2026-02-04 16:32:11,614 - INFO - Creating ensemble models...
+2026-02-04 16:32:11,614 - INFO - Training voting_ensemble...
+2026-02-04 16:34:53,071 - INFO - voting_ensemble - Val R²: 1.0000, Test R²: 0.9999
+2026-02-04 16:34:53,071 - INFO - Training stacking_ensemble...
+2026-02-04 16:34:53,110 - WARNING - Stacking ensemble failed or timed out: "None of [Index([274035, 584175,  59756, 639256, 209272,  80191, 681128,  47253, 110816,\n       488739,\n       ...\n        72356, 373317, 696600, 130259,  84604,  24605, 548345, 631075, 143223,\n       469318],\n      dtype='int32', length=100000)] are in the [columns]"
+2026-02-04 16:34:53,111 - INFO - Generating comparison report...
+2026-02-04 16:34:53,127 - INFO - Comparison report saved to ./week1_2_results\model_comparison\model_comparison_report.csv
+2026-02-04 16:34:53,127 - INFO - Creating model comparison plots...
+2026-02-04 16:34:54,391 - INFO - Multi-metric comparison plot saved to ./week1_2_results\model_comparison\multi_metric_comparison.png
+2026-02-04 16:35:08,554 - INFO - Generating comparison report...
+2026-02-04 16:35:08,557 - ERROR - Error creating comparison plots: name 'plt' is not defined
+2026-02-04 16:35:08,557 - INFO - Saving top 3 models...
+2026-02-04 16:35:08,559 - INFO - Saved ridge to ./week1_2_results\model_comparison\best_models\ridge_best_model.joblib
+2026-02-04 16:35:08,563 - INFO - Saved mlp to ./week1_2_results\model_comparison\best_models\mlp_best_model.joblib
+2026-02-04 16:35:08,681 - INFO - Saved voting_ensemble to ./week1_2_results\model_comparison\best_models\voting_ensemble_best_model.joblib
+2026-02-04 16:35:08,691 - INFO - Complete comparison finished. Best model: ridge with R²: 1.0000
+2026-02-04 16:35:08,799 - INFO - Model comparison completed - Best model: ridge
+2026-02-04 16:35:08,888 - INFO - Loading Phase 2 processed datasets...
+2026-02-04 16:35:08,888 - INFO - Loading data from: ../../project/Water-Usage-Dataset/processed/datasets
+2026-02-04 16:35:15,183 - INFO - Loaded datasets - Train: (777600, 64), Val: (388800, 64), Test: (388800, 64)
+2026-02-04 16:35:15,183 - INFO - Loading production features...
+2026-02-04 16:35:15,184 - INFO - Loaded 51 selected features
+2026-02-04 16:35:15,184 - INFO - Preparing data for model training...
+2026-02-04 16:35:15,528 - INFO - Data prepared - Features: 51, Train samples: 777600
+2026-02-04 16:35:15,542 - INFO - Step 3: Hyperparameter Optimization
+2026-02-04 16:35:15,542 - INFO - Starting complete hyperparameter optimization pipeline...
+2026-02-04 16:35:15,542 - INFO - Starting optimization for 3 models...
+2026-02-04 16:35:15,543 - INFO - Starting XGBoost hyperparameter optimization...
+2026-02-04 16:52:36,437 - INFO - XGBoost optimization completed. Best RMSE: -0.0007
+2026-02-04 16:52:36,443 - INFO - xgboost optimization completed in 1040.90s
+2026-02-04 16:52:36,443 - INFO - Starting LightGBM hyperparameter optimization...
+2026-02-04 16:58:38,754 - INFO - LightGBM optimization completed. Best RMSE: -0.0003
+2026-02-04 16:58:38,771 - INFO - lightgbm optimization completed in 362.33s
+2026-02-04 16:58:38,772 - INFO - Starting Random Forest hyperparameter optimization...
+2026-02-04 17:21:58,580 - INFO - Random Forest optimization completed. Best RMSE: -0.0001
+2026-02-04 17:21:58,591 - INFO - random_forest optimization completed in 1399.82s
+2026-02-04 17:21:58,593 - INFO - Creating models with optimized hyperparameters...
+2026-02-04 17:22:02,987 - INFO - Created optimized xgboost model
+2026-02-04 17:22:08,330 - INFO - Created optimized lightgbm model
+2026-02-04 17:22:48,584 - INFO - Created optimized random_forest model
+2026-02-04 17:22:48,590 - INFO - Optimization results saved to ./week1_2_results\hyperparameter_optimization
+2026-02-04 17:22:48,688 - INFO - Complete optimization finished in 2853.14s
+2026-02-04 17:22:48,689 - INFO - Best model: xgboost with RMSE: -0.0007
+2026-02-04 17:22:48,710 - INFO - Hyperparameter optimization completed - Best model: xgboost
+2026-02-04 17:22:48,747 - INFO - Step 4: Model Interpretability
+2026-02-04 17:22:48,922 - INFO - Using LinearExplainer for linear model
+2026-02-04 17:22:48,959 - INFO - Calculating SHAP values for 1000 samples...
+2026-02-04 17:22:48,961 - INFO - SHAP values calculated with shape: (1000, 51)
+2026-02-04 17:22:50,143 - INFO - Feature importance plot saved to ./week1_2_results\interpretability\feature_importance_bar.png
+2026-02-04 18:49:11,447 - INFO - Feature importance plot saved to ./week1_2_results\interpretability\feature_importance_beeswarm.png
+2026-02-04 18:49:16,691 - INFO - Waterfall plot saved to ./week1_2_results\interpretability\waterfall_instance_0.png
+2026-02-04 18:49:19,737 - INFO - Force plot saved to ./week1_2_results\interpretability\force_plot_instance_0.png
+2026-02-04 18:49:23,213 - INFO - Waterfall plot saved to ./week1_2_results\interpretability\waterfall_0.png
+2026-02-04 18:49:25,811 - INFO - Force plot saved to ./week1_2_results\interpretability\force_0.png
+2026-02-04 18:49:29,153 - INFO - Interpretability results saved to ./week1_2_results\interpretability
+2026-02-04 18:49:29,154 - INFO - Model interpretability analysis completed
+2026-02-04 18:49:29,154 - INFO - Step 5: Creating Final Report
+2026-02-04 18:49:29,164 - INFO - Text report saved to ./week1_2_results\sprint_summary.txt
+2026-02-04 18:49:29,164 - INFO - Final report created successfully
+2026-02-04 18:49:29,164 - INFO - Week 1-2 Sprint completed successfully in 8523.22s!
+2026-02-04 18:49:29,165 - INFO - Best model: ridge
+2026-02-04 18:49:29,165 - INFO - Best R² score: 1.0000
+2026-02-04 18:49:29,165 - INFO - Results saved to: ./week1_2_results

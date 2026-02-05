@@ -1,0 +1,68 @@
+{
+  "train_quality": {
+    "name": "Training",
+    "shape": [
+      777600,
+      64
+    ],
+    "missing_values": "0",
+    "missing_percentage": 0.0,
+    "duplicate_rows": "766867",
+    "zero_values": "38624400",
+    "zero_percentage": 77.61140046296296,
+    "numeric_columns": 63,
+    "categorical_columns": 1,
+    "target_stats": {
+      "mean": 0.8441805544695447,
+      "std": 0.3665332369625937,
+      "min": 0.0031534386907878,
+      "max": 1.27636458107834,
+      "non_zero_count": 32149,
+      "non_zero_percentage": 4.134387860082304
+    }
+  },
+  "val_quality": {
+    "name": "Validation",
+    "shape": [
+      388800,
+      64
+    ],
+    "missing_values": "0",
+    "missing_percentage": 0.0,
+    "duplicate_rows": "383132",
+    "zero_values": "19313289",
+    "zero_percentage": 77.61577690972223,
+    "numeric_columns": 63,
+    "categorical_columns": 1,
+    "target_stats": {
+      "mean": 0.8570162674598177,
+      "std": 0.37848250411194795,
+      "min": 0.0036249082113499,
+      "max": 1.307211495595772,
+      "non_zero_count": 16348,
+      "non_zero_percentage": 4.204732510288066
+    }
+  },
+  "test_quality": {
+    "name": "Test",
+    "shape": [
+      388800,
+      64
+    ],
+    "missing_values": "0",
+    "missing_percentage": 0.0,
+    "duplicate_rows": "383788",
+    "zero_values": "19334920",
+    "zero_percentage": 77.7027070473251,
+    "numeric_columns": 63,
+    "categorical_columns": 1,
+    "target_stats": {
+      "mean": 0.8612687868724981,
+      "std": 0.3925535849192722,
+      "min": 0.0007777635473757,
+      "max": 1.3184405068142977,
+      "non_zero_count": 14582,
+      "non_zero_percentage": 3.750514403292181
+    }
+  }
+}
